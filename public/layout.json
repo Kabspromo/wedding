@@ -1,0 +1,252 @@
+{
+  "width": 26.4,
+  "depth": 12.6,
+  "servingDepth": 3,
+  "walkway": [[11.2,0.4],[11.2,2.4],[12.2,2.4],[12.2,3.9],[14.2,3.9],[14.2,0.4]],
+  "screens": [[[0.25,9.2],[3.078427,12.028427]],[[26.15,9.2],[23.321573,12.028427]]],
+  "buffetCounters": [7,9,12.2,14.2,17,19],
+  "columns": [
+    [
+      8.4,
+      3
+    ],
+    [
+      8.4,
+      9.6
+    ],
+    [
+      18,
+      3
+    ],
+    [
+      18,
+      9.6
+    ]
+  ],
+  "doors": [
+    {
+      "id": "E1",
+      "x": 3.9,
+      "width": 1.2
+    },
+    {
+      "id": "E3",
+      "x": 8.6,
+      "width": 1.2
+    },
+    {
+      "id": "E2",
+      "x": 22.9,
+      "width": 1.2
+    }
+  ],
+  "tables": [
+    {
+      "id": "T01",
+      "kind": "round",
+      "x": 24.7,
+      "d": 1.5,
+      "capacity": 10
+    },
+    {
+      "id": "T02",
+      "kind": "round",
+      "x": 24.7,
+      "d": 3.9,
+      "capacity": 10
+    },
+    {
+      "id": "T03",
+      "kind": "round",
+      "x": 24.7,
+      "d": 6.3,
+      "capacity": 10
+    },
+    {
+      "id": "T04",
+      "kind": "round",
+      "x": 24.7,
+      "d": 8.7,
+      "capacity": 10
+    },
+    {
+      "id": "T05",
+      "kind": "round",
+      "x": 24.7,
+      "d": 11.1,
+      "capacity": 10
+    },
+    {
+      "id": "T06",
+      "kind": "round",
+      "x": 22.4,
+      "d": 1.5,
+      "capacity": 10
+    },
+    {
+      "id": "T07",
+      "kind": "round",
+      "x": 22.4,
+      "d": 3.9,
+      "capacity": 10
+    },
+    {
+      "id": "T08",
+      "kind": "round",
+      "x": 22.4,
+      "d": 6.3,
+      "capacity": 10
+    },
+    {
+      "id": "T09",
+      "kind": "round",
+      "x": 22.4,
+      "d": 8.7,
+      "capacity": 10
+    },
+    {
+      "id": "T10",
+      "kind": "round",
+      "x": 22.4,
+      "d": 11.1,
+      "capacity": 10
+    },
+    {
+      "id": "T11",
+      "kind": "round",
+      "x": 20.1,
+      "d": 1.5,
+      "capacity": 10
+    },
+    {
+      "id": "T12",
+      "kind": "round",
+      "x": 20.1,
+      "d": 3.9,
+      "capacity": 10
+    },
+    {
+      "id": "T13",
+      "kind": "round",
+      "x": 20.1,
+      "d": 6.3,
+      "capacity": 10
+    },
+    {
+      "id": "T14",
+      "kind": "round",
+      "x": 20.1,
+      "d": 8.7,
+      "capacity": 10
+    },
+    {
+      "id": "T15",
+      "kind": "round",
+      "x": 20.1,
+      "d": 11.1,
+      "capacity": 10
+    },
+    {
+      "id": "Y01",
+      "kind": "round",
+      "x": 6.0,
+      "d": 1.5,
+      "capacity": 10
+    },
+    {
+      "id": "Y02",
+      "kind": "round",
+      "x": 6.0,
+      "d": 3.9,
+      "capacity": 10
+    },
+    {
+      "id": "Y03",
+      "kind": "round",
+      "x": 6.0,
+      "d": 6.3,
+      "capacity": 10
+    },
+    {
+      "id": "Y04",
+      "kind": "round",
+      "x": 6.0,
+      "d": 8.7,
+      "capacity": 10
+    },
+    {
+      "id": "Y05",
+      "kind": "round",
+      "x": 6.0,
+      "d": 11.1,
+      "capacity": 10
+    },
+    {
+      "id": "Y06",
+      "kind": "round",
+      "x": 3.7,
+      "d": 1.5,
+      "capacity": 10
+    },
+    {
+      "id": "Y07",
+      "kind": "round",
+      "x": 3.7,
+      "d": 3.9,
+      "capacity": 10
+    },
+    {
+      "id": "Y08",
+      "kind": "round",
+      "x": 3.7,
+      "d": 6.3,
+      "capacity": 10
+    },
+    {
+      "id": "Y09",
+      "kind": "round",
+      "x": 3.7,
+      "d": 8.7,
+      "capacity": 10
+    },
+    {
+      "id": "Y10",
+      "kind": "round",
+      "x": 3.7,
+      "d": 11.1,
+      "capacity": 10
+    },
+    {
+      "id": "S01",
+      "kind": "serpentine",
+      "x": 18.0,
+      "d": 4.8,
+      "capacity": 8,
+      "side": 1
+    },
+    {
+      "id": "S02",
+      "kind": "serpentine",
+      "x": 18.0,
+      "d": 7.8,
+      "capacity": 8,
+      "side": 1
+    },
+    {
+      "id": "S03",
+      "kind": "serpentine",
+      "x": 8.4,
+      "d": 4.8,
+      "capacity": 8,
+      "side": -1
+    },
+    {
+      "id": "S04",
+      "kind": "serpentine",
+      "x": 8.4,
+      "d": 7.8,
+      "capacity": 8,
+      "side": -1
+    }
+  ]
+}

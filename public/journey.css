@@ -1,0 +1,115 @@
+:root { --pine: #253e35; --pine-ink: #263c33; --honey: #e8c49a; }
+.wedding-landing { padding-top: 24px; }
+.wedding-cover { display: grid; grid-template-columns: .83fr 1.17fr; isolation: isolate; overflow: hidden; border-radius: 10px; color: #fff8e8; background: var(--pine); }
+.cover-type { padding: clamp(30px,4.1vw,82px); display: flex; flex-flow: column; align-items: flex-start; justify-content: center; background: radial-gradient(ellipse at 100% 0%,#415043 0%,transparent 70%),#233b32; }
+.cover-kicker,.film-caption span,.place-copy>small { font: 650 10px/1.5 var(--sans); letter-spacing: .17em; }
+.cover-kicker { color: #ecceaa; margin-bottom: clamp(20px,2vw,35px); }
+.cover-type h1 { font-size: clamp(56px,5.8vw,98px); letter-spacing: -.065em; line-height: .99; }
+.cover-type h1 span { display: block; font: italic 400 clamp(23px,2.45vw,42px)/1.3 var(--serif); letter-spacing: -.04em; color: #e9cfaa; margin-bottom: 5px; }
+.cover-type h1 i { color: var(--honey); font-size: .78em; }
+.cover-note { color: #ebe7d9; max-width: 32ch; margin: 20px 0 24px; font-size: clamp(14px,1.1vw,17px); }
+.cover-button,.story-action { display: inline-flex; align-items: center; gap: 15px; font-size: 13px; font-weight: 650; }
+.cover-button { padding: 13px 18px; color: #24392d; background: #f2dfc4; border-radius: 4px; }
+.cover-button:hover { background: #fff1db; }
+.cover-actions { display:flex; align-items:center; flex-wrap:wrap; gap:10px 22px; }
+.cover-portraits { padding:8px 0; color:#f2dfc4; font-size:13px; text-decoration:underline; text-underline-offset:4px; }
+.couple-album { margin:clamp(32px,5vw,64px) 0; }
+.couple-album h2 { color:var(--pine-ink); margin-bottom:16px; scroll-margin-top:20px; }
+.couple-portraits { display:grid; grid-template-columns:minmax(0,4fr) minmax(0,9fr); gap:clamp(8px,1.5vw,22px); align-items:center; }
+.couple-portraits img { width:100%; height:auto; display:block; border-radius:6px; }
+.cover-film { min-height: clamp(360px,32vw,520px); position: relative; overflow: hidden; background: #061310; }
+.arrival-photo,.fly-map,.space-view { position: absolute; width: 100%; height: 100%; inset: 0; }
+.arrival-photo { object-fit: cover; object-position: center 45%; }
+.fly-map { background: #eae6d8 url('/assets/kampala-map.svg') center / cover; opacity: 0; transform-origin: 49% 22%; }
+.space-view { display: grid; place-items: center; opacity: 0; overflow: hidden; background: radial-gradient(ellipse,#102820,#030908 82%); }
+.space-view img { height: 79%; max-width: 92%; object-fit: contain; mix-blend-mode: screen; }
+.space-view span { position: absolute; top: 40%; left: 54%; border-left: 1px solid white; padding: 0 0 0 8px; font: 650 9px/1.3 var(--sans); letter-spacing: .18em; }
+.cover-film[data-frame=earth] .space-view { opacity: 1; animation: earth-arrive 1.55s cubic-bezier(.45,0,.72,.72) both; }
+.cover-film[data-frame=uganda] .fly-map { opacity: 1; animation: land-arrive 1.45s ease-in both; }
+.cover-film[data-frame=hill] .arrival-photo { animation: church-arrive 1.4s ease-out both; }
+@keyframes earth-arrive { from { transform: scale(.96); } 55% { opacity:1; } to { transform: scale(3.4); opacity:.88; } }
+@keyframes land-arrive { from { transform:scale(1.02); filter:brightness(.62); } to { transform:scale(3.3); filter:brightness(1); } }
+@keyframes church-arrive { from { transform:scale(1.12); filter:brightness(.65); } to { transform:scale(1); filter:brightness(1); } }
+.film-caption { position:absolute; inset:auto 0 0; padding: 50px clamp(18px,2.4vw,40px) 23px; display:flex; justify-content:space-between; align-items:end; gap:15px; color:white; background:linear-gradient(transparent,rgba(13,23,17,.79)); }
+.film-caption span { display:block; color:#f4d1a6; font-size:9px; }
+.film-caption strong { display:block; font:400 clamp(18px,1.8vw,27px)/1.3 var(--serif); }
+.film-control,.atlas-fit { border:1px solid #ffffff84; border-radius:22px; padding:7px 12px; font-size:11px; font-weight:600; }
+.film-control { background:#10231cd4; color:white; }
+.film-control[hidden] { display:none; }
+.journey-section { margin:45px 0; }
+.journey-section .section-head { gap:12px; align-items:end; }
+.journey-section h2,.wedding-landing .guide h2,.reception-lineup h2 { color:var(--pine-ink); }
+.day-map { border:1px solid #dcd6c9; background:#fffcf5; border-radius:10px; overflow:hidden; }
+.day-stops { display:flex; gap:2px; background:#f4f0e6; border-bottom:1px solid #dcd6c9; padding:7px; }
+.day-stops button { display:flex; align-items:center; justify-content:center; gap:7px; min-height:37px; border:0; border-radius:5px; font-size:13px; padding:7px 16px; background:transparent; color:#615c51; }
+.day-stops button[aria-pressed=true] { background:#30483d; color:#fff8eb; }
+.journey-spread { display:grid; grid-template-columns:minmax(0,1.6fr) minmax(270px,1fr); }
+.atlas { position:relative; min-width:0; display:flex; background:#eae6d8; overflow:hidden; }
+.atlas-drawing { position:relative; display:grid; place-items:center; width:100%; min-height:285px; aspect-ratio:720/390; }
+.atlas-drawing>svg { position:absolute; inset:0; width:100%; height:100%; }
+.atlas-north,.atlas-fit,.map-source { position:absolute; z-index:1; }
+.atlas-north { top:14px; left:17px; display:grid; text-align:center; font:600 10px/1 var(--sans); color:#405247; }
+.atlas-north span { font-size:21px; font-weight:400; }
+.atlas-fit { display:flex; gap:5px; align-items:center; top:12px; right:12px; background:#fffcf3f5; border-color:#c7c7b5; color:#30483d; }
+.map-source { bottom:0; right:0; padding:3px 7px; font-size:9px; background:#fffdf2e8; color:#515547; }
+.map-source a:hover,.image-credits a { text-decoration:underline; }
+.atlas-names { font:600 8px var(--sans); letter-spacing:2px; fill:#586052; paint-order:stroke; stroke:#f2efdd; stroke-width:2px; }
+.route-line,.route-casing { fill:none; stroke-linejoin:round; stroke-linecap:round; }
+.route-casing { stroke:#fff6e2; stroke-width:6.4; }
+.route-line { stroke:#8e4f43; stroke-width:3.25; }
+.venue-pin { cursor:pointer; }
+.venue-pin text { fill:#273f33; stroke:#faf4e3; stroke-width:4px; paint-order:stroke; font:600 14px var(--serif); }
+.pin-hit { fill:transparent; }
+.pin-dot { fill:#314d40; stroke:white; stroke-width:2px; }
+.place-story { display:flex; flex-direction:column; justify-content:center; min-width:0; border-left:1px solid #ddd9cb; }
+.place-photo { width:100%; height:clamp(94px,9vw,152px); object-fit:cover; object-position:center 48%; }
+.place-copy { padding:clamp(18px,2vw,30px); }
+.place-copy>small { color:#806545; text-transform:uppercase; }
+.place-copy h3 { color:var(--pine-ink); font-size:clamp(26px,2.5vw,42px); line-height:1.07; letter-spacing:-.045em; margin:8px 0 4px; }
+.place-copy p { font-size:14px; }
+.place-copy .place-loc { display:flex; align-items:center; gap:4px; font-size:12px; margin-bottom:12px; }
+.story-action { margin-top:12px; border-bottom:1px solid #81907a; padding-bottom:4px; color:#263c33; }
+.second-action,.route-distance { display:block; margin-top:8px; font-size:11px; color:#635f54; }
+.second-action { text-decoration:underline; }
+.image-credits { font-size:11px; color:#6d685e; margin:22px 0 30px; }
+.image-credits summary { cursor:pointer; }
+.image-credits p { margin-top:8px; }
+.reception-lineup { margin-top:32px; }
+.reception-lineup + .day-map { margin-top:32px; }
+.reception-lineup h2 { margin-bottom:12px; }
+.chair-controls { border-top:1px solid var(--line); padding-top:14px; margin-top:14px; }
+.chair-controls select { margin-bottom:9px; }
+.table-snippets { margin-top:28px; }
+.table-snippets h2 { margin-bottom:12px; }
+.table-snippets .cards { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.table-snippets .card-image { height:clamp(140px,17vw,220px); }
+.table-snippets .card-image img { object-position:center 52%; }
+@media(max-width:900px) {
+  .cover-type { padding:27px; }
+  .cover-film { min-height:335px; }
+  .journey-spread { grid-template-columns:minmax(0,1.3fr) minmax(250px,1fr); }
+}
+@media(max-width:690px) {
+  .couple-portraits { grid-template-columns:1fr; gap:12px; }
+  .couple-portraits img:first-child { width:86%; justify-self:center; }
+  .wedding-landing { padding-top:14px; }
+  .wedding-cover { grid-template-columns:1fr; }
+  .cover-type { padding:26px; }
+  .cover-kicker { margin-bottom:12px; }
+  .cover-note { margin:12px 0 16px; }
+  .cover-film { min-height:0; height:clamp(215px,60vw,310px); }
+  .film-caption { padding-bottom:13px; }
+  .journey-section { margin:29px 0; }
+  .journey-spread { grid-template-columns:1fr; }
+  .day-stops { padding:5px; }
+  .day-stops button { flex:1; padding:7px 2px; font-size:11px; gap:4px; }
+  .atlas-drawing { min-height:215px; }
+  .place-story { border-left:0; border-top:1px solid #ddd9cb; }
+  .place-photo { height:110px; }
+  .place-copy { padding:18px; }
+  .table-snippets .cards { grid-template-columns:1fr; }
+  .journey-section .section-head h2 { font-size:27px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .cover-film * { animation:none!important; }
+}

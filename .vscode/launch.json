@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Martin and Pearl · Guest guide",
+      "type": "msedge",
+      "request": "launch",
+      "url": "http://127.0.0.1:8765/",
+      "webRoot": "${workspaceFolder}/public",
+      "preLaunchTask": "Start Martin and Pearl guest guide"
+    },
+    {
+      "name": "Martin and Pearl · Organiser desk",
+      "type": "msedge",
+      "request": "launch",
+      "url": "http://127.0.0.1:8765/organiser",
+      "webRoot": "${workspaceFolder}/public",
+      "preLaunchTask": "Start Martin and Pearl guest guide"
+    }
+  ]
+}
