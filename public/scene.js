@@ -1,4 +1,4 @@
-import * as T from '/vendor/three.module.min.js';
+import * as T from '/lib/three.module.min.js';
 import { Reflector } from './reflector.js';
 import { positions } from './ui.js';
 

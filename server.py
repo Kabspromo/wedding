@@ -116,10 +116,10 @@ class Handler(BaseHTTPRequestHandler):
                 self.reply(200,content,cookie=cookie)
             elif method == "GET":
                 base = PUBLIC
-                if path in ("/","/organiser","/organiser/"):
+                if path in ("/","/organiser","/organiser/","/admin","/admin/"):
                     name = "index.html"
                 elif path in ("/vendor/three.module.min.js","/vendor/three.core.min.js"):
-                    base, name = ROOT/"vendor", path.rsplit("/",1)[1]
+                    base, name = PUBLIC/"lib", path.rsplit("/",1)[1]
                 else:
                     name = path.lstrip("/")
                 file = (base/name).resolve()

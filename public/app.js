@@ -147,7 +147,8 @@ async function route() {
   cleanup = () => {};
   const n = ++revision;
   const [hash, focus] = location.hash.slice(1).split('/');
-  active = location.pathname.startsWith('/organiser') ? 'organiser' : pages.some(p => p[0] === hash) ? hash : 'welcome';
+  const organiser = /^\/(admin|organiser)\/?$/.test(location.pathname);
+  active = organiser ? 'organiser' : pages.some(p => p[0] === hash) ? hash : 'welcome';
   $('#nav').innerHTML = pages.map(([id, label]) => '<a href="/#' + id + '" ' + (active === id ? 'aria-current="page"' : '') + '>' + label + '</a>').join('');
   updateInvite();
   window.scrollTo(0, 0);
